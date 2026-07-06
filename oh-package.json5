@@ -1,0 +1,11 @@
+{
+  "modelVersion": "6.0.2",
+  "name": "harmony_sudu",
+  "version": "1.0.0",
+  "description": "Fast & Furious style racing game for HarmonyOS",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.25",
+    "@ohos/hamock": "1.0.0"
+  }
+}

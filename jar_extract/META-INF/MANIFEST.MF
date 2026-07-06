@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+MIDlet-Vendor: mob.ua
+MIDlet-Version: 1.1.2
+SEMC-Screen-Size: 240,320
+MIDlet-1: Fast & Furious 6, /icon.png, GloftFAF6
+MicroEdition-Configuration: CLDC-1.1
+Created-By: 1.6.0_05 (Sun Microsystems Inc.)
+MIDlet-Icon: /icon.png
+MIDlet-Name: Fast & Furious 6
+MicroEdition-Profile: MIDP-2.0
+Nokia-MIDlet-Category: Game
+SiteURL: wap.mob.ua
